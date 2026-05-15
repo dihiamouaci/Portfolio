@@ -1,93 +1,370 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Dihia Mouaci | Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
 
-  <header class="hero">
-    <h1>Dihia Mouaci</h1>
-    <p>Étudiante en informatique | Python, IA, Data Engineering & Développement Web</p>
-    <div class="buttons">
-      <a href="#projects">Voir mes projets</a>
-      <a href="#contact">Me contacter</a>
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+    <div class="logo">
+      Dihia<span>.</span>
     </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button id="themeBtn" class="theme-btn">🌙</button>
+      <button id="menuBtn" class="menu-btn">☰</button>
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+
+  <header id="home" class="hero">
+
+    <div class="hero-content">
+
+      <p class="tag">
+        M2 Data Analytics & Big Data
+      </p>
+
+      <h1>
+        Bonjour, je suis
+        <span>Dihia Mouaci</span>
+      </h1>
+
+      <h2>
+        <span id="typing"></span>
+      </h2>
+
+      <p class="hero-text">
+        Étudiante en Data Analytics & Big Data passionnée par
+        l’intelligence artificielle,
+        le Machine Learning, le Data Engineering et les projets orientés données.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#projects" class="btn primary">
+          Voir mes projets
+        </a>
+
+        <a href="#contact" class="btn secondary">
+          Me contacter
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+
+    <div class="hero-card">
+
+      <div class="card-glow"></div>
+
+      <h3>Profil</h3>
+
+      <p>
+        Data • IA • MLOps
+      </p>
+
+      <div class="mini-stats">
+
+        <div>
+          <strong>4+</strong>
+          <span>Projets</span>
+        </div>
+
+        <div>
+          <strong>10+</strong>
+          <span>Technologies</span>
+        </div>
+
+      </div>
+
+    </div>
+
   </header>
 
-  <section id="about">
+  <!-- ABOUT -->
+
+  <section id="about" class="section reveal">
+
     <h2>À propos</h2>
+
     <p>
-      Je suis étudiante en informatique, intéressée par l’intelligence artificielle,
-      le développement web, les APIs, le Machine Learning et le Data Engineering.
-      J’aime construire des projets complets, de la préparation des données jusqu’à
-      l’interface utilisateur.
+      Je suis étudiante en M2 Data Analytics & Big Data.
+      J'ai travaillé sur des projets de Machine Learning,
+      de streaming temps réel, de Computer Vision,
+      d'APIs et de développement web.
     </p>
+
   </section>
 
-  <section id="skills">
-    <h2>Compétences</h2>
-    <div class="skills">
-      <span>Python</span>
-      <span>SQL</span>
-      <span>Flask</span>
-      <span>FastAPI</span>
-      <span>Machine Learning</span>
-      <span>YOLOv8</span>
-      <span>Kafka</span>
-      <span>Flink</span>
-      <span>Git / GitHub</span>
-      <span>Postman</span>
+  <!-- SKILLS -->
+
+<section id="skills" class="section reveal">
+
+  <h2>Compétences</h2>
+
+  <div class="skills-grid">
+
+    <div class="skill-box">
+      <h3>Programmation</h3>
+      <p>
+        Python, JavaScript, Java, PHP, SQL
+      </p>
     </div>
-  </section>
 
-  <section id="projects">
+    <div class="skill-box">
+      <h3>Data Analytics & BI</h3>
+      <p>
+        Power BI, Tableau, Excel, Datavisualisation
+      </p>
+    </div>
+
+    <div class="skill-box">
+      <h3>Machine Learning & IA</h3>
+      <p>
+        Scikit-learn, YOLOv8, PySpark
+      </p>
+    </div>
+
+    <div class="skill-box">
+      <h3>Data Engineering</h3>
+      <p>
+        Kafka, Flink, ETL, Databricks
+      </p>
+    </div>
+
+    <div class="skill-box">
+      <h3>Cloud & DevOps</h3>
+      <p>
+        Docker, Microsoft Azure, ZenML, GitHub
+      </p>
+    </div>
+
+    <div class="skill-box">
+      <h3>Développement Web</h3>
+      <p>
+        HTML, CSS, Bootstrap, Flask, FastAPI
+      </p>
+    </div>
+
+    <div class="skill-box">
+      <h3>SIG & Géospatial</h3>
+      <p>
+        QGIS, ArcGIS
+      </p>
+    </div>
+
+    <div class="skill-box">
+      <h3>Outils & Systèmes</h3>
+      <p>
+        Linux, Cisco, Jira
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- PROJECTS -->
+
+  <section id="projects" class="section reveal">
+
     <h2>Projets</h2>
 
-    <div class="project-card">
-      <h3>StyleScan — Détection de vêtements</h3>
-      <p>
-        Projet d’intelligence artificielle utilisant YOLOv8 et DeepFashion pour détecter
-        des catégories vestimentaires en image ou en temps réel via webcam.
-      </p>
-      <p><strong>Technologies :</strong> Python, YOLOv8, DeepFashion, FastAPI, OpenCV</p>
-      <a href="#">Voir le projet GitHub</a>
+    <div class="filters">
+
+      <button class="filter-btn active" data-filter="all">
+        Tous
+      </button>
+
+      <button class="filter-btn" data-filter="ml">
+        Machine Learning
+      </button>
+
+      <button class="filter-btn" data-filter="ia">
+        IA
+      </button>
+
+      <button class="filter-btn" data-filter="data">
+        Data Engineering
+      </button>
+
     </div>
 
-    <div class="project-card">
-      <h3>Real Estate Price Prediction</h3>
-      <p>
-        Application web de prédiction des prix immobiliers avec Flask et Machine Learning,
-        basée sur des données de logements.
-      </p>
-      <p><strong>Technologies :</strong> Python, Flask, Pandas, Scikit-learn, HTML/CSS</p>
-      <a href="#">Voir le projet GitHub</a>
-    </div>
+    <div class="projects-grid">
 
-    <div class="project-card">
-      <h3>Streaming temps réel avec Kafka & Flink</h3>
-      <p>
-        Pipeline de traitement de données en temps réel avec Kafka, Apache Flink et topics
-        de streaming pour analyser des flux de données.
-      </p>
-      <p><strong>Technologies :</strong> Kafka, Flink, Docker, Python, Data Engineering</p>
-      <a href="#">Voir le projet GitHub</a>
+      <!-- PROJECT 1 -->
+
+      <div class="project-card" data-category="ia">
+
+        <span class="project-label">
+          Computer Vision
+        </span>
+
+        <h3>StyleScan</h3>
+
+        <p>
+          Détection intelligente de vêtements avec YOLOv8,
+          DeepFashion et webcam temps réel.
+        </p>
+
+        <p class="tech">
+          Python • YOLOv8 • FastAPI • OpenCV
+        </p>
+
+        <a href="#">
+          Voir GitHub →
+        </a>
+
+      </div>
+
+      <!-- PROJECT 2 -->
+
+      <div class="project-card" data-category="ml">
+
+        <span class="project-label">
+          Machine Learning
+        </span>
+
+        <h3>Customer Churn Prediction</h3>
+
+        <p>
+          Modèle de prédiction des clients susceptibles de quitter un service.
+        </p>
+
+        <p class="tech">
+          Python • Pandas • Scikit-learn
+        </p>
+
+        <a href="#">
+          Voir GitHub →
+        </a>
+
+      </div>
+
+      <!-- PROJECT 3 -->
+
+      <div class="project-card" data-category="ml">
+
+        <span class="project-label">
+          Web App ML
+        </span>
+
+        <h3>Real Estate Prediction</h3>
+
+        <p>
+          Application Flask de prédiction des prix immobiliers.
+        </p>
+
+        <p class="tech">
+          Flask • Python • HTML/CSS
+        </p>
+
+        <a href="#">
+          Voir GitHub →
+        </a>
+
+      </div>
+
+      <!-- PROJECT 4 -->
+
+      <div class="project-card" data-category="data">
+
+        <span class="project-label">
+          Streaming
+        </span>
+
+        <h3>Kafka & Flink Streaming</h3>
+
+        <p>
+          Pipeline de streaming temps réel avec Kafka,
+          Flink et Docker.
+        </p>
+
+        <p class="tech">
+          Kafka • Flink • Docker
+        </p>
+
+        <a href="#">
+          Voir GitHub →
+        </a>
+
+      </div>
+
     </div>
 
   </section>
 
-  <section id="contact">
+  <!-- CONTACT -->
+
+  <section id="contact" class="section reveal">
+
     <h2>Contact</h2>
-    <p>Email : dihiamouaci@gmail.com</p>
-    <p>GitHub : <a href="#">ton-lien-github</a></p>
-    <p>LinkedIn : <a href="#">ton-lien-linkedin</a></p>
+
+    <p>
+      Disponible pour stage, alternance ou opportunité en Data / IA.
+    </p>
+
+    <div class="contact-cards">
+
+      <a href="mailto:dihiamouaci@gmail.com">
+        📧 dihiamouaci@gmail.com
+      </a>
+
+      <a href="#">
+        💻 GitHub
+      </a>
+
+      <a href="#">
+        🔗 LinkedIn
+      </a>
+
+    </div>
+
   </section>
+
+  <!-- FOOTER -->
 
   <footer>
-    <p>© 2026 Dihia Mouaci</p>
+
+    <p>
+      © 2026 Dihia Mouaci — Portfolio
+    </p>
+
   </footer>
 
+  <!-- JS -->
+
+  <script src="script.js"></script>
+
 </body>
+
 </html>
